@@ -10,7 +10,7 @@ For example if the bots prefix is set to `?` then the two ways to invoke a comma
   - ?help
   - @ClemBot help
 
-
+<br><br>
 <b>Contents</b>
 
 * Assignable Roles
