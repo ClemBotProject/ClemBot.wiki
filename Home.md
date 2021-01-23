@@ -18,7 +18,7 @@ This concept will be represented in the wiki pages like so
 
 * Assignable Roles
 * Designated Channels
-* Claims
+* Authorization Claims
 * Custom Prefix
 * Tags
 * Welcome Messages
