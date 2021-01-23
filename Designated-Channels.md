@@ -1,6 +1,6 @@
 <h1>Designated Channels</h1>
 
-In Clembot Designated Channels are channels that server admins have created for Clembot to send different messages in. The currently available designated channels are: 
+In Clembot Designated Channels are channels that server admins have created for Clembot to send different messages in. You can add a designation to as many channels as you'd like and a channel can have as many designations as you'd like. The currently available designated channels are: 
 ```
 1. message_log
   - Channel for Clembot to log all message edits and deletions
