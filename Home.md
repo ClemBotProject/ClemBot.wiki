@@ -13,8 +13,7 @@ For example if the bots prefix is set to `?` then the two ways to invoke a comma
 
 This concept will be represented in the wiki pages like so 
   - \<prefix>hello
-
-<br><br>
+<br>
 <b>Contents</b>
 
 * Assignable Roles
