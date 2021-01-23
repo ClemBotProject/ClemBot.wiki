@@ -5,8 +5,8 @@ Clembot does a lot of different things so this wiki is here to help you navigate
 <h3><b>How to read the wiki</b></h3>
 the variable <prefix> represents the bots assigned prefix in the server, OR the bots mention. 
 The mention serves as a global prefix no matter what the designated prefix is. 
-
-for example if the bots prefix is set to `?` then the two ways to invoke a command are as follows
+<br><br>
+For example if the bots prefix is set to `?` then the two ways to invoke a command are as follows
   - ?help
   - @ClemBot help
 
