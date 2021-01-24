@@ -1,6 +1,6 @@
 <h1>Authorization Claims</h1>
 
-Claims represent different permissions within the bots. Claims are added to different roles and anyone how has that role is granted access to the functionality/commands that that claim authorizes.
+Claims represent different permissions within the bots. Claims are added to different roles and anyone that has that role is granted access to the functionality/commands that that claim authorizes.
 
 Anyone with admins perms is automatically granted all claims irregardless of their other roles.
 
