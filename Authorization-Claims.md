@@ -2,23 +2,18 @@
 
 Claims represent different permissions within the bots. Claims are added to different roles and anyone how has that role is granted access to the functionality/commands that that claim authorizes.
 
+Anyone with admins perms is automatically granted all claims irregardless of their other roles.
+
 The current available claims are
 
 * <b>designated_channel_view</b> : Allows for viewing of available and assigned designated channels in a server
 * <b>designated_channel_modify</b> : Allows for adding and removing designations from channels in a server
-
 * <b>custom_prefix_set</b> : Allows for the prefix the Clembot responds to in a server to be set
-
 * <b>welcome_message_view</b> : Allows for the welcome message dmd to the new members to be viewed
-
 * <b>welcome_message_modify</b> : Allows for the welcome message dmd to the new members to be set
-
 * <b>tag_add</b> : Allows tags to be added in a server
-
 * <b>tag_delete</b> : Allows other peoples tags to be deleted in a server
-
 * <b>assignable_roles_add</b> : Allows for adding a role as assignable
-
 * <b>assignable_roles_delete</b> : Allows for removing a role as assignable
 
 * <b>delete_message</b> : Allows for deletion of any message that Clembot reacts with a trashcan too
