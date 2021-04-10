@@ -10,6 +10,8 @@ In Clembot Designated Channels are channels that server admins have created for 
   - Channel for Clembot to log all users that leave the server
 4. starboard
   - Channel to allow for starred messages to be immortalized for eternity
+4. startup_log
+  - Channel for Clembot to notify when it is stopped and started
 ```
 <h3>Usage</h3>
 
