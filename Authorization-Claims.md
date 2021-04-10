@@ -15,13 +15,18 @@ The current available claims are
 * <b>tag_delete</b> : Allows other peoples tags to be deleted in a server
 * <b>assignable_roles_add</b> : Allows for adding a role as assignable
 * <b>assignable_roles_delete</b> : Allows for removing a role as assignable
-
 * <b>delete_message</b> : Allows for deletion of any message that Clembot reacts with a trashcan too
-
 * <b>emote_add</b> : Allows for use of the emote add command
-
 * <b>claims_view</b> : Allows for viewing of claims that a user or role has
-
 * <b>claims_modify</b> : Allows for modifying the assigned claims of a role
-
 * <b>manage_class_add</b> : Allows for usage of the class creation wizard
+
+To add a claim to a role run the command 
+`<prefix>claims add <claim> @role
+
+To remove a claim from a role run the command 
+`<prefix>claims delete <claim> @role
+
+To list all claims on a user or role run
+
+`<prefix>claims list @role` or `<prefix>claims list @user`
