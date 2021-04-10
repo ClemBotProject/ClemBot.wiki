@@ -22,10 +22,12 @@ The current available claims are
 * <b>manage_class_add</b> : Allows for usage of the class creation wizard
 
 To add a claim to a role run the command 
-`<prefix>claims add <claim> @role
+
+`<prefix>claims add <claim> @role`
 
 To remove a claim from a role run the command 
-`<prefix>claims delete <claim> @role
+
+`<prefix>claims delete <claim> @role`
 
 To list all claims on a user or role run
 
