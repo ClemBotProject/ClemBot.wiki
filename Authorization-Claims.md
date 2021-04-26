@@ -20,6 +20,11 @@ The current available claims are
 * <b>claims_view</b> : Allows for viewing of claims that a user or role has
 * <b>claims_modify</b> : Allows for modifying the assigned claims of a role
 * <b>manage_class_add</b> : Allows for usage of the class creation wizard
+* <b>moderation_warn</b> : Allows for usage of the warn command
+* <b>moderation_mute</b> : Allows for usage of the mute command
+* <b>moderation_ban</b> : Allows for usage of the ban command
+* <b>moderation_infraction_view</b> : Allows for usage of the infractions command to list a given users warnings
+
 
 To add a claim to a role run the command 
 
