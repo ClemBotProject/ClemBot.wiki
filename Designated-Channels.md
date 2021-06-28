@@ -12,6 +12,8 @@ In Clembot Designated Channels are channels that server admins have created for 
   - Channel to allow for starred messages to be immortalized for eternity
 4. startup_log
   - Channel for Clembot to notify when it is stopped and started
+5. moderation_log
+  - Channel for Clembot to send a log of all moderation actions that happen in the server
 ```
 <h3>Usage</h3>
 
