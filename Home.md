@@ -14,6 +14,8 @@ For example if the bots prefix is set to `?` then the two ways to invoke a comma
 This concept will be represented in the wiki pages like so 
   - \<prefix>hello
 
+<h3> Change The default prefix </h3>
+
 To change the prefix the bot responds to simply run 
   - @ClemBot prefix  <NewPrefixHere>
 
