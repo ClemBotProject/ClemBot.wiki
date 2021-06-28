@@ -17,7 +17,7 @@ This concept will be represented in the wiki pages like so
 <h3> Change The default prefix </h3>
 
 To change the prefix the bot responds to simply run 
-  - @ClemBot prefix  <NewPrefixHere>
+  - @ClemBot prefix  \<NewPrefixHere>
 
 <br>
 <b>Contents</b>
